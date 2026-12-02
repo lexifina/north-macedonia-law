@@ -1,0 +1,17 @@
+{
+ "corpus": "mk/national/acts",
+ "path": "north-macedonia/national/acts",
+ "acts": 20064,
+ "future_branch": "idno",
+ "publisher": "Службен весник на Република Северна Македонија",
+ "name": "North Macedonia",
+ "code": "MK",
+ "language": "mk",
+ "coverage": "20064 acts, 22870 dated versions from 1952-04-23 to 2026-11-10",
+ "history": "in-force",
+ "history_from": "1952-04-23",
+ "record_to": "2026-11-11",
+ "checked_on": "2026-11-11",
+ "record_note": "Publisher: Службен весник на Република Северна Македонија.",
+ "in_force_trailer": "In-force"
+}
